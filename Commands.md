@@ -1,7 +1,7 @@
 ## Available Commands
 
-* [Execute](https://github.com/SimonFlash/CmdControl/wiki/Documentation#Execute): Execute a command with a modified source or delay
-* [SendMessage](https://github.com/SimonFlash/CmdControl/wiki/Documentation#SendMessage): Send a un-prefixed (raw) message to a source
+* [Execute](https://github.com/SimonFlash/CmdControl/wiki/Commands#execute): Execute a command with a modified source or delay
+* [SendMessage](https://github.com/SimonFlash/CmdControl/wiki/Commands#sendmessage): Send a un-prefixed (raw) message to a source
 
 ***
 
@@ -40,5 +40,12 @@ Aliases: `sendmessage`, `sm`
 Permission: `cmdcontrol.command.sendmessage.base`  
 
 Sends a un-prefixed (raw) message to the given source (see above). This is similar to Minecraft's `/tellraw` command, but it uses a message with formatting codes instead of JSON.
+
+#### Examples
+
+* `/cc sm Simon_Flash hiya &a:D`: Sends the formatted `hiya :D` message to `Simon_Flash`
+* `/cc sm #console heyyo &e.-.`: Sends the formatted `heyyo .-.` message to console*
+
+*Some consoles do not support color formatting
 
 ***
